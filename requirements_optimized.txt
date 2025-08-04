@@ -1,0 +1,65 @@
+# Optimized Requirements for Healthcare Assistant
+# Performance-focused package versions
+
+# Core async runtime
+asyncio-mqtt==0.16.1
+aiofiles==23.2.1
+
+# Azure OpenAI and credentials
+azure-core==1.29.5
+azure-identity==1.15.0
+openai==1.3.7
+
+# Real-time communication (optimized versions)
+websockets==12.0
+rtclient>=1.0.0
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Date/time handling (lightweight)
+pytz==2023.3
+
+# JSON processing (faster C implementation)
+orjson==3.9.10  # Faster JSON parsing/serialization
+
+# Database connectivity (with connection pooling)
+asyncpg==0.29.0  # For PostgreSQL async connections
+aiomysql==0.2.0  # For MySQL async connections
+redis==5.0.1     # For caching layer
+
+# Monitoring and performance
+psutil==5.9.6    # System resource monitoring
+memory-profiler==0.61.0  # Memory usage profiling
+
+# Logging and debugging
+structlog==23.2.0  # Structured logging
+colorama==0.4.6    # Colored terminal output
+
+# Type checking and validation
+pydantic==2.5.0    # Fast data validation
+typing-extensions==4.8.0
+
+# HTTP client (async)
+httpx==0.25.2      # Async HTTP client
+aiohttp==3.9.1     # Alternative async HTTP
+
+# Development and testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-benchmark==4.0.0
+black==23.11.0
+mypy==1.7.1
+
+# Production server
+uvicorn[standard]==0.24.0  # ASGI server with performance extras
+gunicorn==21.2.0           # WSGI server for production
+
+# Security
+cryptography==41.0.7
+bcrypt==4.1.2
+
+# Optional: APM and monitoring
+# prometheus-client==0.19.0
+# opentelemetry-api==1.21.0
+# opentelemetry-sdk==1.21.0
